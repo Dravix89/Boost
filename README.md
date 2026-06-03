@@ -1,36 +1,100 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Boost - Plateforme de Soutien Scolaire & Coaching
 
-## Getting Started
+Plateforme web de soutien personnalisé et de coaching individuel, conçue pour booster les résultats et accompagner les élèves dans l'atteinte de leurs objectifs.
 
-First, run the development server:
+## Stack technique
+
+- **Framework** : Next.js 16 (App Router)
+- **Runtime** : React 19
+- **Langage** : TypeScript
+- **Style** : Tailwind CSS v4
+- **UI** : Radix UI, Headless UI, Lucide React, Heroicons
+- **Formulaires** : React Hook Form + Zod
+- **État global** : Redux Toolkit + Redux Persist
+- **Notifications** : React Hot Toast
+- **Police** : Geist (Google Fonts)
+
+## Lancer le projet
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Ouvre [http://localhost:3000](http://localhost:3000) dans ton navigateur.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Structure du projet
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+app/
+├── about/
+│   └── page.tsx
+├── coaching/
+│   └── page.tsx
+├── components/
+│   ├── ui/
+│   │   └── select.tsx
+│   ├── AccessSteps.tsx
+│   ├── AvailableGroupsSection.tsx
+│   ├── BenefitCard.tsx
+│   ├── CoachCard.tsx
+│   ├── CoachesSection.tsx
+│   ├── CoachingMethodSection.tsx
+│   ├── CommitmentCard.tsx
+│   ├── CommitmentSection.tsx
+│   ├── ContactForm.tsx
+│   ├── CourseCard.tsx
+│   ├── CourseGrid.tsx
+│   ├── CourseHeader.tsx
+│   ├── CourseOverview.tsx
+│   ├── CourseSection.tsx
+│   ├── CTASection.tsx
+│   ├── FilterTabs.tsx
+│   ├── Footer.tsx
+│   ├── GroupCard.tsx
+│   ├── Header.tsx
+│   ├── HeroSection.tsx
+│   ├── HowItWorksSection.tsx
+│   ├── HowJoinGroup.tsx
+│   ├── InfoItem.tsx
+│   ├── MethodStep.tsx
+│   ├── Pagination.tsx
+│   ├── PracticalInfo.tsx
+│   ├── Questions.tsx
+│   ├── ServiceCard.tsx
+│   ├── ServicesSection.tsx
+│   ├── SpecialOffer.tsx
+│   ├── StatsSection.tsx
+│   ├── TestimoialsSection.tsx
+│   ├── Testimonials.tsx
+│   ├── ValueCard.tsx
+│   ├── ValueSection.tsx
+│   ├── WhyCoachingSection.tsx
+│   └── WhyGroupSection.tsx
+├── contact/
+│   └── page.tsx
+├── cours/
+│   ├── [id]/
+│   │   └── page.tsx
+│   └── page.tsx
+├── groupes/
+│   └── page.tsx
+├── lib/
+│   └── utils.ts
+├── privacy/
+│   └── page.tsx
+├── terms/
+│   └── page.tsx
+├── globals.css
+├── layout.tsx
+└── page.tsx
+```
 
-## Learn More
+## Scripts disponibles
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Commande | Description |
+|----------|-------------|
+| `npm run dev` | Lance le serveur de développement (Turbopack) |
+| `npm run build` | Build de production |
+| `npm run start` | Lance le serveur de production |
+| `npm run lint` | Analyse du code |
